@@ -13,6 +13,8 @@ export default function LoginPage() {
   const router = useRouter()
   const supabase = createClient()
 
+  //Important Comment
+
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault()
     setLoading(true)
